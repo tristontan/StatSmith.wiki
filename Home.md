@@ -1,46 +1,45 @@
 Create a comprehensive project wiki that documents all aspects of your work. The wiki should be organized, easy to navigate, and follow best practices for technical documentation. It should contain the following sections:
 
 1. Home Page
-○ Project overview and objectives
-○ Team members and their roles
-○ Quick links to key sections
+* Project overview and objectives
+* Team members and their roles
+* Quick links to key sections
 
 2. Business Understanding
-○ Detailed description of the business problem
-○ Key stakeholders and their needs
-○ Success criteria for the project
+* Detailed description of the business problem
+* Key stakeholders and their needs
+* Success criteria for the project
 
 3. Data
-○ Data sources and collection methods
-○ Data dictionary
-○ Initial data exploration findings
-○ Data quality assessment
-Understanding
+* Data sources and collection methods
+* Data dictionary
+* Initial data exploration findings
+* Data quality assessment understanding
 
 4. Data
-○ Data cleaning processes
-○ Feature engineering techniques
-○ SQL queries used for data transformation (with explanations)
-○ Final dataset structure
+* Data cleaning processes
+* Feature engineering techniques
+* SQL queries used for data transformation (with explanations)
+* Final dataset structure
 
 5. Modeling
-○ Modeling techniques considered
-○ Model selection criteria
-○ Detailed description of the chosen model(s)
-○ Model performance metrics and interpretation
+* Modeling techniques considered
+* Model selection criteria
+* Detailed description of the chosen model(s)
+* Model performance metrics and interpretation
 
 6. Evaluation
-○ Evaluation of model performance against business objectives
-○ Limitations of the current approach
-○ Suggestions for model improvements
+* Evaluation of model performance against business objectives
+* Limitations of the current approach
+* Suggestions for model improvements
 
 7. Deployment
-○ API documentation
-■ Endpoints
-■ Request/response formats
-■ Usage examples
-○ Instructions for running the Docker container
-○ Monitoring and maintenance considerations
+* API documentation
+* Endpoints
+* Request/response formats
+* Usage examples
+* Instructions for running the Docker container
+* Monitoring and maintenance considerations
 
 8. Technical Implementation
 ○ Repository structure
