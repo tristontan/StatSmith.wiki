@@ -42,48 +42,48 @@ Create a comprehensive project wiki that documents all aspects of your work. The
 * Monitoring and maintenance considerations
 
 8. Technical Implementation
-○ Repository structure
-○ Setup instructions
-○ Dependency management
-Preparation
-  ○ Code style guide adherence
+* Repository structure
+* Setup instructions
+* Dependency management
+* Preparation
+* Code style guide adherence
 
 9. Analytical Findings
-○ Key insights from the data analysis
-○ Visualizations and their interpretations
-○ Answers to the business questions
+* Key insights from the data analysis
+* Visualizations and their interpretations
+* Answers to the business questions
 
 10. Recommendations
-○ Prioritized list of recommendations
-○ Implementation roadmap
-○ Expected impact of each recommendation
+* Prioritized list of recommendations
+* Implementation roadmap
+* Expected impact of each recommendation
 
 11. Future Work
-○ Areas for further research
-○ Potential enhancements to the current solution
+* Areas for further research
+* Potential enhancements to the current solution
 
 12. Lessons Learned
-○ Challenges faced and how they were overcome
-○ Insights gained during the project
-○ Reflections on the team's approach and process
+* Challenges faced and how they were overcome
+* Insights gained during the project
+* Reflections on the team's approach and process
 
 13. References
-○ Citations for any external sources used
-○ Links to relevant documentation or research papers
+* Citations for any external sources used
+* Links to relevant documentation or research papers
 
 14. Appendices
-○ Any additional information that doesn't fit into the main sections
-○ Detailed technical explanations or proofs, if necessary
+* Any additional information that doesn't fit into the main sections
+* Detailed technical explanations or proofs, if necessary
 
 
 Guidelines for the Wiki:
-● Use clear, concise language appropriate for both technical and non-technical readers
-● Include a table of contents for easy navigation
-● Use internal links to connect related information across pages
-● Incorporate visuals (charts, diagrams, screenshots) to illustrate key points
-● Maintain consistent formatting throughout the wiki
-● Regularly update the wiki as the project progresses
-● Ensure all team members contribute to and review the wiki content
+* Use clear, concise language appropriate for both technical and non-technical readers
+* Include a table of contents for easy navigation
+* Use internal links to connect related information across pages
+* Incorporate visuals (charts, diagrams, screenshots) to illustrate key points
+* Maintain consistent formatting throughout the wiki
+* Regularly update the wiki as the project progresses
+* Ensure all team members contribute to and review the wiki content
 
 
 Optional
