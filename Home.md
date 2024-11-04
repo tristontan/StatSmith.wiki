@@ -10,13 +10,13 @@ Create a comprehensive project wiki that documents all aspects of your work. The
 * Key stakeholders and their needs
 * Success criteria for the project
 
-3. Data
+3. Data Understanding
 * Data sources and collection methods
 * Data dictionary
 * Initial data exploration findings
 * Data quality assessment understanding
 
-4. Data
+4. Data Preparation
 * Data cleaning processes
 * Feature engineering techniques
 * SQL queries used for data transformation (with explanations)
