@@ -40,6 +40,6 @@ The primary objectives are to identify operational bottlenecks, optimize guest f
 |[Subgroup A Question 1](https://github.com/tristontan/StatSmith/wiki/1.-Subgroup-A-Question-1)|insert details|
 |[Subgroup A Question 2](https://github.com/tristontan/StatSmith/wiki/2.-Subgroup-A-Question-2)|insert details|
 |[Subgroup A Question 3](https://github.com/tristontan/StatSmith/wiki/3.-Subgroup-A-Question-3)|insert details|
-|[Subgroup A Optional Question](https://github.com/tristontan/StatSmith/wiki/1.-Subgroup-A-Question-1)|insert details|
+|[Subgroup A Optional Question](https://github.com/tristontan/StatSmith/wiki/4.-Subgroup-A-Optional-Question)|insert details|
 |[Subgroup B Question 1](https://github.com/tristontan/StatSmith/wiki/5.-Subgroup-B-Question-3)|insert details|
 
