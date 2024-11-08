@@ -1,14 +1,38 @@
+# Project Overview
 
-1. Home Page
-* Project overview and objectives
-* Team members and their roles
-* Quick links to key sections
+The goal of this project is to develop a data-driven system for improving the guest experience at attractions and entertainment venues. These venues often struggle to provide consistently excellent guest experiences due to a lack of comprehensive understanding of the guest journey, preferences, and pain points. Traditional methods of data collection and analysis often fall short of offering actionable insights that can directly enhance operations, marketing, and guest satisfaction. This project aims to bridge that gap by leveraging advanced data analysis, machine learning, and predictive modeling techniques to map and analyze the entire guest journey—from pre-visit planning to post-visit feedback.
 
-Guidelines for the Wiki:
-* Use clear, concise language appropriate for both technical and non-technical readers
-* Include a table of contents for easy navigation
-* Use internal links to connect related information across pages
-* Incorporate visuals (charts, diagrams, screenshots) to illustrate key points
-* Maintain consistent formatting throughout the wiki
-* Regularly update the wiki as the project progresses
-* Ensure all team members contribute to and review the wiki content
+The primary objectives are to identify operational bottlenecks, optimize guest flow, personalize experiences, and improve guest satisfaction. Additionally, this system has the potential to enhance revenue and operational efficiency by addressing key business questions through a data-driven approach.
+
+# Project Objectives
+
+## Guest Journey Analysis and Segmentation:
+
+* Identify key factors influencing guest satisfaction at each stage of the journey, such as wait times, service quality, and attraction popularity.
+* Segment guests based on behaviors, preferences, and demographics to uncover distinct patterns and tailor experiences accordingly.
+* Visualize common guest journey patterns and analyze how they vary across different segments, attractions, and times of day.
+
+## Experience Optimization and Predictive Modeling:
+
+* Develop predictive models to forecast guest flow and demand for attractions, services, and resources, incorporating factors like weather, events, and seasonality.
+* Propose operational changes such as attraction layout adjustments, schedule modifications, and resource reallocation to optimize the guest experience.
+* Optimize staff allocation across the venue to meet varying demand, reducing wait times and ensuring better service levels during peak periods.
+
+# The Team
+
+| Role | Name |  Email |
+|----------|----------|----------|
+| Guest Satisfaction Metric | Kelly Tan Jing Ying  | e0969022@u.nus.edu|
+| Guest Segmentation Model | Ho Hoi Kay Robyn | e0968551@u.nus.edu|
+| Guest Segmentation Model | Tay Jie Ling Jaclyn | jaclyntay@u.nus.edu|
+| Guest Journey Analysis | Belle Koh | e0773392@u.nus.edu|
+| Demand Forecasting Model | Mario Francisco Montana | mariofmontana@u.nus.edu|
+| Demand Forecasting Model | Tan Meng Chin Triston | triston.tan@u.nus.edu|
+| Experience Optimization | Charles Goek | e0725901@u.nus.edu|
+| Experience Optimization | Lim Ka Yi | limky@u.nus.edu|
+
+
+
+# Quick Links To The Key Sections
+
+
