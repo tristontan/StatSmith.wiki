@@ -35,4 +35,7 @@ The primary objectives are to identify operational bottlenecks, optimize guest f
 
 # Quick Links To The Key Sections
 
-
+| Section  | Details |
+|-|-|
+|[Subgroup A Question 1]|insert details|
+| 2     | [Version Control and Collaboration](https://github.com/vonneumman/DSA3101-2410/wiki/2.-Version-Control-and-Collaboration) | 
