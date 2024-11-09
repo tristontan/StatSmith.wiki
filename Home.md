@@ -28,8 +28,8 @@ The primary objectives are to identify operational bottlenecks, optimize guest f
 | Guest Journey Analysis | Belle Koh | e0773392@u.nus.edu|
 | Demand Forecasting Model | Mario Francisco Montana | mariofmontana@u.nus.edu|
 | Demand Forecasting Model | Tan Meng Chin Triston | triston.tan@u.nus.edu|
-| Experience Optimization | Charles Goek | e0725901@u.nus.edu|
-| Experience Optimization | Lim Ka Yi | limky@u.nus.edu|
+| Guest Flow Simulation & Experience Optimization | Charles Goek | e0725901@u.nus.edu|
+| Guest Flow Simulation & Experience Optimization | Lim Ka Yi | limky@u.nus.edu|
 
 
 
@@ -42,7 +42,7 @@ The primary objectives are to identify operational bottlenecks, optimize guest f
 |[Subgroup A Question 3](https://github.com/tristontan/StatSmith/wiki/3.-Subgroup-A-Question-3)||insert details|
 |[Subgroup A Optional Question](https://github.com/tristontan/StatSmith/wiki/4.-Subgroup-A-Optional-Question)||insert details|
 |[Subgroup B Question 1 and Optional Question 1](https://github.com/tristontan/StatSmith/wiki/5.-Subgroup-B-Question-1-and-Optional-Question-1)|[Code](https://github.com/tristontan/StatSmith/tree/d147712d77c8b56a5b72217a3b172561a7e2975d/subgroup_B/question_1_and_op_question_1)|insert details|
-|[Subgroup B Question 2](https://github.com/tristontan/StatSmith/wiki/6.-Subgroup-B-Question-2)||insert details|
-|[Subgroup B Question 3](https://github.com/tristontan/StatSmith/wiki/7.-Subgroup-B-Question-3)|[Code](https://github.com/tristontan/StatSmith/tree/main/subgroup_B/question_3)|insert details|
+|[Subgroup B Question 2](https://github.com/tristontan/StatSmith/wiki/6.-Subgroup-B-Question-2)||Guest Flow Simulation|
+|[Subgroup B Question 3](https://github.com/tristontan/StatSmith/wiki/7.-Subgroup-B-Question-3)|[Code](https://github.com/tristontan/StatSmith/tree/main/subgroup_B/question_3)|Linear Programming Optimization Model|
 
 
