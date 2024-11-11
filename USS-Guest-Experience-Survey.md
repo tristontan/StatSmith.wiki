@@ -50,7 +50,7 @@ We addressed these biases by generating synthetic data.
 ## Challenges
 
 ## Appendix
-- (Link to Survey Questions)
+- [Full Survey Questions](https://github.com/tristontan/StatSmith/blob/main/data/USS%20Guest%20Experience.pdf)
 - (Link to Raw Data)
 
 # Synthetic Data Generation
