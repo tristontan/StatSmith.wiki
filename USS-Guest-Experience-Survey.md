@@ -96,7 +96,7 @@ Some participants appeared to provide answers without careful consideration, suc
 
 ## Appendix
 - [Full Survey Questions](https://github.com/tristontan/StatSmith/blob/main/data/USS%20Guest%20Experience.pdf)
-- (Link to Raw Data)
+- [Link to Raw Data](https://drive.google.com/file/d/1Pf2jtoHdISoe7Mp6II7EgkE6JUhysMXy/view?usp=sharing)
 
 # Synthetic Data Generation
 ## Overview
