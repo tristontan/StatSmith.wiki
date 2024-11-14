@@ -83,10 +83,20 @@ Visitors rated their likelihood of returning and factors that would encourage th
 - Sampling Method: The survey used a voluntary response method, distributed online to reach a diverse group of USS visitors.
 - Data Collection: Data was collected over a specified period via Google Forms, with responses automatically recorded.
 
+**Version 1 - Used for Subgroup A Q1 and Q3**
+
+Detailed explanation for the data cleaning (V1) can be found [here](https://github.com/tristontan/StatSmith/wiki/1.-Subgroup-A-Question-1#data-preparation).
+
+**Version 2 - Used for Subgroup A Q2**
+
+Detailed explanation and guide to the data cleaning (V2) can be found [here](https://github.com/tristontan/StatSmith/wiki/2.-Subgroup-A-Question-2#data-cleaning-processes-data-cleaning---version-2). 
+
+Note that V2 represents a second version of the data cleaning code where, unlike V1, has two columns regrouped and dropped, namely `USS Companion [Colleagues]` and `USS Companion [None]`. The rationale for doing do can also be find in the detailed explanation for data cleaning V2.
+
 ## Key Findings
 The survey gathered a total of 190 responses.
 
-(describe here or link to somewhere if key findings are presented in other files)
+Detailed EDA Analysis on the original data can be found [here](https://github.com/tristontan/StatSmith/wiki/2.-Subgroup-A-Question-2#eda---original-data). Analytical findings based off the EDA on the Synthesised data, but [reflective of the original EDA](https://github.com/tristontan/StatSmith/wiki/2.-Subgroup-A-Question-2#eda---original-and-synthesised-data), can be found [here](https://github.com/tristontan/StatSmith/wiki/2.-Subgroup-A-Question-2#key-insights-from-the-data-analysis).
 
 ## Limitations and Challenges Faced
 While the survey provided valuable insights, here are some limitations:
@@ -131,15 +141,34 @@ We strived to retrieve as much valuable information about our respondents' exper
 # Synthetic Data Generation
 ## Overview
 
+As observed from the EDA above, there is a high imbalance present in the original survey data. Thus, we will address it through data synthesis. 
+
+**Note:** 
+
+- Steps taken to perform data synthesis V1 (used by Subgroup A Q1 and Subgroup A Q3) are the same, except that data synthesis V1 synthesises data on the entire dataset and uses `dsa3101_data_synthesis_from_original_uss_guest_satisfaction_survey.py`. This is because Subgroup A Q1 and Q3 needs to analyse and visualise the behaviour of the entire dataset and does not need to split the data for model training, thus there is no concern of data leakage and it would be more meaningful to have more data to perform analysis on.
+- In contrast, data synthesis V2 uses `v2_cleaned_imbalanced_survey_data.xlsx` for the original data (which was cleaned using data cleaning V2) and first splits the data into train, validation and test sets before performing data synthesis on just the train data. This is because Subgroup A Q2 requires the data for model training and thus to avoid data leakage whilst reducing bias from the imbalanced data, we split the data for data synthesis V2 before performing data synthesis.
+
 ## Objectives
 
+- Address data imbalance
+
 ## Data Requirements
+
+**V1 - Synthesise entire dataset**: 
+
+**V2 - Synthesise train dataset only**: [`v2_cleaned_imbalanced_survey_data.xlsx`](https://github.com/tristontan/StatSmith/blob/main/data/processed/v2_cleaned_imbalanced_survey_data.xlsx)
 
 ## Synthetic Data Generation Process
 
 ### Steps
 
+Detailed steps taken to perform data synthesis V1 (used by Subgroup A Q1 and Q3) can be found [here]().
+
+Detailed steps taken to perform data synthesis V2 (used by Subgroup A Q2) can be found [here](https://github.com/tristontan/StatSmith/wiki/2.-Subgroup-A-Question-2#data-synthesis-version-2---train-data-only).
+
 ## Validation
+
+Detailed validation of the synthesised data for V2 can be found [here](https://github.com/tristontan/StatSmith/wiki/2.-Subgroup-A-Question-2#5-smote). The validation method is the same for V1.
 
 ## Limitations and Challenges Faced
 
@@ -149,10 +178,11 @@ The original dataset has 190 responses with 171 features after data cleaning. Fu
 ## Appendix
 
 **Data Synthesis Version 1 - Entire dataset**
-- [Link to Data Synthesis Code Version 1 - Entire dataset]()
+- [Link to Data Synthesis Code Version 1 - Entire dataset](https://github.com/tristontan/StatSmith/blob/main/data_processing_code/dsa3101_data_synthesis_from_original_uss_guest_satisfaction_survey.py)
 - [Link to Synthesised Data Version 1 - Entire dataset]()
 
 **Data Synthesis Version 2 - Only Train dataset**
 - [Link to Data Synthesis Code Version 2 - Only Train dataset]()
-- [Link to Synthesised Data Version 2 - Only Train dataset]()
-
+- [Link to Synthesised Train Data Version 2 - Only Train dataset](https://github.com/tristontan/StatSmith/blob/main/data/processed/subgroup_a_question_2_train.xlsx)
+- [Link to Synthesised Validation Data Version 2 - Only Train dataset](https://github.com/tristontan/StatSmith/blob/main/data/processed/subgroup_a_question_2_val.xlsx)
+- [Link to Synthesised Test Data Version 2 - Only Train dataset](https://github.com/tristontan/StatSmith/blob/main/data/processed/subgroup_a_question_2_test.xlsx)
