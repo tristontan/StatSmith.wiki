@@ -28,8 +28,8 @@ The primary objectives are to identify operational bottlenecks, optimize guest f
 | Guest Journey Analysis | Belle Koh | e0773392@u.nus.edu|
 | Demand Forecasting Model | Mario Francisco Montana | mariofmontana@u.nus.edu|
 | Demand Forecasting Model | Tan Meng Chin Triston | triston.tan@u.nus.edu|
-| Guest Flow Simulation & Experience Optimization | Charles Goek | e0725901@u.nus.edu|
-| Guest Flow Simulation & Experience Optimization | Lim Ka Yi | limky@u.nus.edu|
+| Guest Flow Simulation & Resource Allocation Optimization Model | Charles Goek | e0725901@u.nus.edu|
+| Guest Flow Simulation & Resource Allocation Optimization Model | Lim Ka Yi | limky@u.nus.edu|
 
 
 
@@ -37,9 +37,9 @@ The primary objectives are to identify operational bottlenecks, optimize guest f
 
 | Wiki Section  | Code |Details|
 |-|-|-|
-|[Subgroup A Question 1](https://github.com/tristontan/StatSmith/wiki/1.-Subgroup-A-Question-1)|[Folder](https://github.com/tristontan/StatSmith/tree/main/subgroup_A/compulsory_qn_1_folder)|Guest Satisfaction Factors|
-|[Subgroup A Question 2](https://github.com/tristontan/StatSmith/wiki/2.-Subgroup-A-Question-2)|[Folder](https://github.com/tristontan/StatSmith/tree/main/subgroup_A/compulsory_qn_2)|Guest Segmentation|
-|[Subgroup A Question 3](https://github.com/tristontan/StatSmith/wiki/3.-Subgroup-A-Question-3)|[Folder](https://github.com/tristontan/StatSmith/tree/main/subgroup_A/compulsory_qn_3)|Guest Journey Pattern|
+|[Subgroup A Question 1](https://github.com/tristontan/StatSmith/wiki/1.-Subgroup-A-Question-1)|[Folder](https://github.com/tristontan/StatSmith/tree/main/subgroup_A/compulsory_qn_1_folder)|Guest Satisfaction Metric|
+|[Subgroup A Question 2](https://github.com/tristontan/StatSmith/wiki/2.-Subgroup-A-Question-2)|[Folder](https://github.com/tristontan/StatSmith/tree/main/subgroup_A/compulsory_qn_2)|Guest Segmentation Model|
+|[Subgroup A Question 3](https://github.com/tristontan/StatSmith/wiki/3.-Subgroup-A-Question-3)|[Folder](https://github.com/tristontan/StatSmith/tree/main/subgroup_A/compulsory_qn_3)|Guest Journey Analysis|
 |[Subgroup A Optional Question](https://github.com/tristontan/StatSmith/wiki/4.-Subgroup-A-Optional-Question)||insert details|
 |[Subgroup B Question 1 and Optional Question 1](https://github.com/tristontan/StatSmith/wiki/5.-Subgroup-B-Question-1-and-Optional-Question-1)|[Folder](https://github.com/tristontan/StatSmith/tree/d147712d77c8b56a5b72217a3b172561a7e2975d/subgroup_B/question_1_and_op_question_1)|Demand Forecasting Model|
 |[Subgroup B Question 2](https://github.com/tristontan/StatSmith/wiki/6.-Subgroup-B-Question-2)|[Folder](https://github.com/tristontan/StatSmith/tree/main/subgroup_B/question_2)|Guest Flow Simulation|
