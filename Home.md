@@ -22,12 +22,12 @@ The primary objectives are to identify operational bottlenecks, optimize guest f
 
 | Role | Name |  Email |
 |----------|----------|----------|
-| Guest Satisfaction Metric | Kelly Tan Jing Ying  | e0969022@u.nus.edu|
+| Guest Satisfaction Metric & Real-Time Sentiment Analysis System | Kelly Tan Jing Ying  | e0969022@u.nus.edu|
 | Guest Segmentation Model | Ho Hoi Kay Robyn | e0968551@u.nus.edu|
-| Guest Segmentation Model | Tay Jie Ling Jaclyn | jaclyntay@u.nus.edu|
+| Guest Segmentation Model & Dynamic Pricing System | Tay Jie Ling Jaclyn | jaclyntay@u.nus.edu|
 | Guest Journey Analysis | Belle Koh | e0773392@u.nus.edu|
-| Demand Forecasting Model | Mario Francisco Montana | mariofmontana@u.nus.edu|
-| Demand Forecasting Model | Tan Meng Chin Triston | triston.tan@u.nus.edu|
+| Demand Forecasting Model & Automated Data Ingestion System | Mario Francisco Montana | mariofmontana@u.nus.edu|
+| Demand Forecasting Model & Automated Data Ingestion System | Tan Meng Chin Triston | triston.tan@u.nus.edu|
 | Guest Flow Simulation & Resource Allocation Optimization Model | Charles Goek | e0725901@u.nus.edu|
 | Guest Flow Simulation & Resource Allocation Optimization Model | Lim Ka Yi | limky@u.nus.edu|
 
@@ -40,8 +40,8 @@ The primary objectives are to identify operational bottlenecks, optimize guest f
 |[Subgroup A Question 1](https://github.com/tristontan/StatSmith/wiki/1.-Subgroup-A-Question-1)|[Folder](https://github.com/tristontan/StatSmith/tree/main/subgroup_A/compulsory_qn_1_folder)|Guest Satisfaction Metric|
 |[Subgroup A Question 2](https://github.com/tristontan/StatSmith/wiki/2.-Subgroup-A-Question-2)|[Folder](https://github.com/tristontan/StatSmith/tree/main/subgroup_A/compulsory_qn_2)|Guest Segmentation Model|
 |[Subgroup A Question 3](https://github.com/tristontan/StatSmith/wiki/3.-Subgroup-A-Question-3)|[Folder](https://github.com/tristontan/StatSmith/tree/main/subgroup_A/compulsory_qn_3)|Guest Journey Analysis|
-|[Subgroup A Optional Question 1 & 2](https://github.com/tristontan/StatSmith/wiki/4.-Subgroup-A-Optional-Question)|[Folder 1](https://github.com/tristontan/StatSmith/tree/main/subgroup_A/optional_qn_1) [Folder 2](https://github.com/tristontan/StatSmith/tree/main/subgroup_A/optional_qn_2)||
-|[Subgroup B Question 1 and Optional Question 1](https://github.com/tristontan/StatSmith/wiki/5.-Subgroup-B-Question-1-and-Optional-Question-1)|[Folder](https://github.com/tristontan/StatSmith/tree/d147712d77c8b56a5b72217a3b172561a7e2975d/subgroup_B/question_1_and_op_question_1)|Demand Forecasting Model|
+|[Subgroup A Optional Question 1 & 2](https://github.com/tristontan/StatSmith/wiki/4.-Subgroup-A-Optional-Question)|[Folder 1](https://github.com/tristontan/StatSmith/tree/main/subgroup_A/optional_qn_1) [Folder 2](https://github.com/tristontan/StatSmith/tree/main/subgroup_A/optional_qn_2)|Real-time Sentiment Analysis System & Dynamic Pricing System|
+|[Subgroup B Question 1 and Optional Question 1](https://github.com/tristontan/StatSmith/wiki/5.-Subgroup-B-Question-1-and-Optional-Question-1)|[Folder](https://github.com/tristontan/StatSmith/tree/d147712d77c8b56a5b72217a3b172561a7e2975d/subgroup_B/question_1_and_op_question_1)|Demand Forecasting Model & Automated Data Ingestion System|
 |[Subgroup B Question 2](https://github.com/tristontan/StatSmith/wiki/6.-Subgroup-B-Question-2)|[Folder](https://github.com/tristontan/StatSmith/tree/main/subgroup_B/question_2)|Guest Flow Simulation|
 |[Subgroup B Question 3](https://github.com/tristontan/StatSmith/wiki/7.-Subgroup-B-Question-3)|[Folder](https://github.com/tristontan/StatSmith/tree/main/subgroup_B/question_3)|Linear Programming Optimization Model|
 
