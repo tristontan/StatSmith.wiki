@@ -125,15 +125,15 @@ We strived to retrieve as much valuable information about our respondents' exper
 **Survey questions and Raw Data:**
 - [Full Survey Questions](https://github.com/tristontan/StatSmith/blob/main/data/USS%20Guest%20Experience.pdf)
 - [Link to Raw Data](https://drive.google.com/file/d/1Pf2jtoHdISoe7Mp6II7EgkE6JUhysMXy/view?usp=sharing)
-- [Link to Cleaned Open-ended questions]()
+- [Link to Cleaned Open-ended questions](https://github.com/tristontan/StatSmith/blob/main/data/processed/Survey_open_ended_questions.xlsx)
 
 **Data Cleaning Version 1 - All columns included**
-- [Link to Data Cleaning Code Version 1 - All columns included]()
-- [Link to Cleaned Data Version 1 - All columns included]()
+- [Link to Data Cleaning Code Version 1 - All columns included](https://github.com/tristontan/StatSmith/blob/main/data_processing_code/dsa3101_data_synthesis_from_original_uss_guest_satisfaction_survey.py)
+- [Link to Cleaned Data Version 1 - All columns included](https://github.com/tristontan/StatSmith/blob/main/data/processed/Survey_cleaned_imbalanced.csv)
 
 **Data Cleaning Version 2 - Some columns regrouped and dropped included**
-- [Link to Data Cleaning Code Version 2 - Some columns regrouped and dropped]()
-- [Link to Cleaned Data Version 2 - Some columns regrouped and dropped]()
+- [Link to Data Cleaning Code Version 2 - Some columns regrouped and dropped](https://github.com/tristontan/StatSmith/blob/main/data_processing_code/subgroup_a_question_2_data_cleaning.ipynb)
+- [Link to Cleaned Data Version 2 - Some columns regrouped and dropped](https://github.com/tristontan/StatSmith/blob/main/data/processed/v2_cleaned_imbalanced_survey_data.xlsx)
 
 
 ***
@@ -154,7 +154,9 @@ As observed from the EDA above, there is a high imbalance present in the origina
 
 ## Data Requirements
 
-**V1 - Synthesise entire dataset**: 
+Below are the cleaned and original data for the respective versions:
+
+**V1 - Synthesise entire dataset**: [`Survey_cleaned_imbalanced.csv`](https://github.com/tristontan/StatSmith/blob/main/data/processed/Survey_cleaned_imbalanced.csv)
 
 **V2 - Synthesise train dataset only**: [`v2_cleaned_imbalanced_survey_data.xlsx`](https://github.com/tristontan/StatSmith/blob/main/data/processed/v2_cleaned_imbalanced_survey_data.xlsx)
 
@@ -162,7 +164,7 @@ As observed from the EDA above, there is a high imbalance present in the origina
 
 ### Steps
 
-Detailed steps taken to perform data synthesis V1 (used by Subgroup A Q1 and Q3) can be found [here]().
+Detailed steps taken to perform data synthesis V1 (used by Subgroup A Q1 and Q3) can be found [here](https://github.com/tristontan/StatSmith/wiki/1.-Subgroup-A-Question-1#data-preparation).
 
 Detailed steps taken to perform data synthesis V2 (used by Subgroup A Q2) can be found [here](https://github.com/tristontan/StatSmith/wiki/2.-Subgroup-A-Question-2#data-synthesis-version-2---train-data-only).
 
@@ -179,10 +181,10 @@ The original dataset has 190 responses with 171 features after data cleaning. Fu
 
 **Data Synthesis Version 1 - Entire dataset**
 - [Link to Data Synthesis Code Version 1 - Entire dataset](https://github.com/tristontan/StatSmith/blob/main/data_processing_code/dsa3101_data_synthesis_from_original_uss_guest_satisfaction_survey.py)
-- [Link to Synthesised Data Version 1 - Entire dataset]()
+- [Link to Synthesised Data Version 1 - Entire dataset](https://github.com/tristontan/StatSmith/blob/main/data/processed/Survey_cleaned_balanced.xlsx)
 
 **Data Synthesis Version 2 - Only Train dataset**
-- [Link to Data Synthesis Code Version 2 - Only Train dataset]()
+- [Link to Data Synthesis Code Version 2 - Only Train dataset](https://github.com/tristontan/StatSmith/blob/main/subgroup_A/compulsory_qn_2/DSA3101_Project_Question_2_DataSynthesis.ipynb)
 - [Link to Synthesised Train Data Version 2 - Only Train dataset](https://github.com/tristontan/StatSmith/blob/main/data/processed/subgroup_a_question_2_train.xlsx)
 - [Link to Synthesised Validation Data Version 2 - Only Train dataset](https://github.com/tristontan/StatSmith/blob/main/data/processed/subgroup_a_question_2_val.xlsx)
 - [Link to Synthesised Test Data Version 2 - Only Train dataset](https://github.com/tristontan/StatSmith/blob/main/data/processed/subgroup_a_question_2_test.xlsx)
