@@ -25,9 +25,9 @@ The primary objectives are to identify operational bottlenecks, optimize guest f
 | Guest Satisfaction Metric & Dynamic Pricing System  | Kelly Tan Jing Ying  | e0969022@u.nus.edu|
 | Guest Segmentation Model & Dynamic Pricing System  | Ho Hoi Kay Robyn | e0968551@u.nus.edu|
 | Guest Segmentation Model & Real-Time Sentiment Analysis System | Tay Jie Ling Jaclyn | jaclyntay@u.nus.edu|
-| Guest Journey Analysis & Sentiment Analysis | Belle Koh | e0773392@u.nus.edu|
+| Guest Journey Analysis & Survey Reviews Sentiment Analysis | Belle Koh | e0773392@u.nus.edu|
 | Demand Forecasting Model & Automated Data Ingestion System | Mario Francisco Montana | mariofmontana@u.nus.edu|
-| Demand Forecasting Model, Automated Data Ingestion System & Sentiment Analysis | Tan Meng Chin Triston | triston.tan@u.nus.edu|
+| Demand Forecasting Model, Automated Data Ingestion System & Survey Reviews Sentiment Analysis | Tan Meng Chin Triston | triston.tan@u.nus.edu|
 | Guest Flow Simulation & Resource Allocation Optimization Model | Charles Goek | e0725901@u.nus.edu|
 | Guest Flow Simulation & Resource Allocation Optimization Model | Lim Ka Yi | limky@u.nus.edu|
 
